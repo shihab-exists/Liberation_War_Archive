@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liberation War Archive</title>
+<meta name="description" content="Online archive of documents, interviews and photographs of the Liberation War of Bangladesh 1971.">
+<meta name="keywords" content="Liberation War, Bangladesh, 1971, archive, documents, interviews, photographs">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Liberation War Archive","description":"Archive of the Liberation War of Bangladesh 1971"}
+</script>
+</head>
+<body>
+<header>
+<div class="bar">
+<h1>Liberation War Archive</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#documents">Documents</a>
+<a href="#interviews">Interviews</a>
+<a href="#photos">Photographs</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+<section id="home" class="hero">
+<div class="circle"></div>
+<h2>Remembering 1971</h2>
+<p>This archive keeps the history and memories of the Liberation War of Bangladesh. The war ended with the birth of Bangladesh on 16 December 1971. These records help us remember the sacrifice of millions of people.</p>
+<div class="grid featured">
+<a class="card" href="#documents"><h3>Documents</h3><p>Declarations, treaties and official papers.</p></a>
+<a class="card" href="#interviews"><h3>Interviews</h3><p>Voices of those who lived through the war.</p></a>
+<a class="card" href="#photos"><h3>Photographs</h3><p>Key moments, places and people.</p></a>
+</div>
+</section>
+<section id="documents" class="wrap">
+<h2>Documents</h2>
+<label>Show type:
+<select onchange="filterItems('doc', this.value)">
+<option value="all">All</option>
+<option value="Declaration">Declaration</option>
+<option value="Treaty">Treaty</option>
+<option value="Official">Official Document</option>
+</select>
+</label>
+<div class="grid">
+<div class="doc card" data-type="Declaration">
+<span class="badge">Declaration</span>
+<h3>Declaration of Independence</h3>
+<p>26 March 1971 | Relevance: High</p>
+<details><summary>View details</summary>
+<p>Description: The declaration of independence of Bangladesh.</p>
+<p>Publication date: 26 March 1971</p>
+<p>Source: Replace with source name</p>
+</details>
+</div>
+<div class="doc card" data-type="Declaration">
+<span class="badge">Declaration</span>
+<h3>Proclamation of Independence</h3>
+<p>10 April 1971 | Relevance: High</p>
+<details><summary>View details</summary>
+<p>Description: The proclamation issued by the first government of Bangladesh at Mujibnagar.</p>
+<p>Publication date: 10 April 1971</p>
+<p>Source: Replace with source name</p>
+</details>
+</div>
+<div class="doc card" data-type="Treaty">
+<span class="badge">Treaty</span>
+<h3>Treaty of Peace, Friendship and Cooperation</h3>
+<p>9 August 1971 | Relevance: Medium</p>
+<details><summary>View details</summary>
+<p>Description: The treaty signed between India and the Soviet Union during 1971.</p>
+<p>Publication date: 9 August 1971</p>
+<p>Source: Replace with source name</p>
+</details>
+</div>
+<div class="doc card" data-type="Official">
+<span class="badge">Official Document</span>
+<h3>Instrument of Surrender</h3>
+<p>16 December 1971 | Relevance: High</p>
+<details><summary>View details</summary>
+<p>Description: The document signed in Dhaka that ended the war.</p>
+<p>Publication date: 16 December 1971</p>
+<p>Source: Replace with source name</p>
+</details>
+</div>
+</div>
+</section>
+<section id="interviews" class="wrap alt">
+<h2>Interviews</h2>
+<div class="grid">
+<div class="card">
+<span class="badge">Audio</span>
+<h3>Freedom Fighter</h3>
+<p>Biography: Replace with name, age and district of the person.</p>
+<p>Summary: Replace with a short summary of the testimony.</p>
+<audio controls src="interview1.mp3"></audio>
+</div>
+<div class="card">
+<span class="badge">Video</span>
+<h3>Eyewitness</h3>
+<p>Biography: Replace with name, age and district of the person.</p>
+<p>Summary: Replace with a short summary of the testimony.</p>
+<video controls src="interview2.mp4"></video>
+</div>
+</div>
+</section>
+<section id="photos" class="wrap">
+<h2>Photographs</h2>
+<label>Show category:
+<select onchange="filterItems('photo', this.value)">
+<option value="all">All</option>
+<option value="Events">Events</option>
+<option value="Locations">Locations</option>
+<option value="Themes">Themes</option>
+</select>
+</label>
+<p class="note">Click a photograph to zoom in or out.</p>
+<div class="grid">
+<div class="photo card" data-type="Events">
+<div class="frame"><img src="photo1.jpg" alt="Event photograph" onclick="this.classList.toggle('zoom')"></div>
+<p>Category: Events</p>
+<a class="button" href="photo1.jpg" download>Download</a>
+</div>
+<div class="photo card" data-type="Locations">
+<div class="frame"><img src="photo2.jpg" alt="Location photograph" onclick="this.classList.toggle('zoom')"></div>
+<p>Category: Locations</p>
+<a class="button" href="photo2.jpg" download>Download</a>
+</div>
+<div class="photo card" data-type="Themes">
+<div class="frame"><img src="photo3.jpg" alt="Theme photograph" onclick="this.classList.toggle('zoom')"></div>
+<p>Category: Themes</p>
+<a class="button" href="photo3.jpg" download>Download</a>
+</div>
+</div>
+</section>
+<section id="contact" class="wrap alt">
+<h2>Contact</h2>
+<div class="contact">
+<form id="form" class="card">
+<label>Name<input type="text" id="name"></label>
+<label>Email<input type="email" id="email"></label>
+<label>Subject<input type="text" id="subject"></label>
+<label>Message<textarea id="message" rows="5"></textarea></label>
+<label>File upload<input type="file" id="file"></label>
+<button type="submit">Send</button>
+<p id="result"></p>
+</form>
+<div class="card">
+<h3>Contact the administrators</h3>
+<p>Email: admin@liberationarchive.com</p>
+<p>Phone: +880 1234 567890</p>
+<p>Address: Dhaka, Bangladesh</p>
+</div>
+</div>
+</section>
+<footer><p>Liberation War Archive</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
